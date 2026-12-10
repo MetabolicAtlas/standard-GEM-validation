@@ -28,7 +28,7 @@
                 },
                 "cobrapy-load-matlab": {
                   "description": "Check if the model in Matlab format can be loaded with cobrapy.",
-                  "errors": "\"Unsupported operation: <ast.Subscript object at 0x7fdc09338820>\"",
+                  "errors": "\"Unsupported operation: <ast.Subscript object at 0x79f3d4834a00>\"",
                   "status": false,
                   "version": "0.30.0"
                 },
@@ -40,7 +40,7 @@
                 },
                 "cobrapy-load-yaml": {
                   "description": "Check if the model in YAML can be loaded with cobrapy.",
-                  "errors": "\"Unsupported operation: <ast.Subscript object at 0x7fdc01474370>\"",
+                  "errors": "\"Unsupported operation: <ast.Subscript object at 0x79f3cc7dc3a0>\"",
                   "status": false,
                   "version": "0.30.0"
                 },
