@@ -124,7 +124,7 @@
                 "memote-score": {
                   "description": "Check the score of the model in SBML format with Memote.",
                   "errors": "",
-                  "status": 0.539989463150812,
+                  "status": 0.5361330566086479,
                   "version": "0.17.0"
                 },
                 "yamllint": {
