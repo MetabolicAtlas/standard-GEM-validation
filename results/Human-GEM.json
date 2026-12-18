@@ -320,8 +320,8 @@
       {
         "main": {
           "metrics": {
-            "metabolites": 8374,
-            "reactions": 12748
+            "metabolites": 8349,
+            "reactions": 12677
           },
           "standard-GEM": [
             {
@@ -368,12 +368,12 @@
                 "memote-score": {
                   "description": "Check the score of the model in SBML format with Memote.",
                   "errors": "",
-                  "status": 0.3158200643873561,
+                  "status": 0.31681977038862236,
                   "version": "0.17.0"
                 },
                 "yamllint": {
                   "description": "Check if the model in YAML format is formatted correctly.",
-                  "errors": "[\"1:1: missing document start \\\"---\\\" (document-start)\", \"3:3: wrong indentation: expected at least 3 (indentation)\", \"13:3: wrong indentation: expected at least 3 (indentation)\", \"36143:13: truthy value should be one of [false, true] (truthy)\", \"36146:16: truthy value should be one of [false, true]",
+                  "errors": "[\"1:1: missing document start \\\"---\\\" (document-start)\", \"3:3: wrong indentation: expected at least 3 (indentation)\", \"13:3: wrong indentation: expected at least 3 (indentation)\", \"35962:13: truthy value should be one of [false, true] (truthy)\", \"35965:16: truthy value should be one of [false, true]",
                   "status": false,
                   "version": "1.37.1"
                 }
